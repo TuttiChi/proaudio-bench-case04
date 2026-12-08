@@ -1,0 +1,148 @@
+<REAPER_PROJECT 0.1 "7.0" 1733100000
+  SAMPLERATE 48000 0 0
+  MASTER_NCHAN 4
+  <TRACK
+    NAME "Clip_01 (4ch)"
+    NCHAN 4
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 0 0 0
+    IPHASE 0
+    <ITEM
+      POSITION 0
+      LENGTH 18.000000
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      NAME "Clip_01.wav"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "Clip_01.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "Clip_02 (3ch)"
+    NCHAN 4
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    <ITEM
+      POSITION 0
+      LENGTH 18.000000
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      NAME "Clip_02.wav"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "Clip_02.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "Clip_03 (2ch)"
+    NCHAN 2
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    <ITEM
+      POSITION 0
+      LENGTH 18.000000
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      NAME "Clip_03.wav"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "Clip_03.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "Clip_04 (4ch)"
+    NCHAN 4
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    <ITEM
+      POSITION 0
+      LENGTH 18.000000
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      NAME "Clip_04.wav"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "Clip_04.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "Clip_05 (3ch)"
+    NCHAN 4
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    <ITEM
+      POSITION 0
+      LENGTH 18.000000
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      NAME "Clip_05.wav"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "Clip_05.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "Clip_06 (4ch)"
+    NCHAN 4
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    <ITEM
+      POSITION 0
+      LENGTH 18.000000
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      NAME "Clip_06.wav"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "Clip_06.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "Clip_07 (2ch)"
+    NCHAN 2
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    <ITEM
+      POSITION 0
+      LENGTH 18.000000
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      NAME "Clip_07.wav"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "Clip_07.wav"
+      >
+    >
+  >
+  <TRACK
+    NAME "Clip_08 (2ch)"
+    NCHAN 2
+    VOLPAN 1 0 -1 -1 1
+    MUTESOLO 1 0 0
+    IPHASE 0
+    <ITEM
+      POSITION 0
+      LENGTH 18.000000
+      FADEIN 1 0.01 0 1 0 0 0
+      FADEOUT 1 0.01 0 1 0 0 0
+      NAME "Clip_08.wav"
+      VOLPAN 1 0 1 -1
+      <SOURCE WAVE
+        FILE "Clip_08.wav"
+      >
+    >
+  >
+>
